@@ -1,8 +1,5 @@
-// Вариант 21
-void main() {
-    IO.println(String.format("Hello and welcome!"));
-
-    for (int i = 1; i <= 5; i++) {
-        IO.println("i = " + i);
+public class Main {
+    public static void main(String[] args) {
+        new ui().run();
     }
 }
